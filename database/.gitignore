@@ -1,0 +1,33 @@
+# Credenciais
+.env
+.env.*
+!.env.example
+*.local
+
+# Configuracoes privadas
+config/flyway.conf
+config/flyway.toml
+config/*.local.conf
+config/*.local.toml
+
+# Backups e exportacoes
+backups/
+exports/
+*.dump
+*.backup
+*.bak
+
+# Logs e arquivos temporarios
+logs/
+*.log
+*.tmp
+temp/
+
+# Editores de codigo
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
